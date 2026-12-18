@@ -5,9 +5,9 @@
 ## 🚀 مشاريعي — My Projects
 
 ### 🏨 فنادق مراكش — Hotels Marrakech
-دليل 55 فندقاً ورياضاً وفيلا وإقامة في مراكش، مع الأثمنة والتقييمات والمواقع والحجز، بالعربية والفرنسية والإنجليزية.
+دليل 85 فندقاً ورياضاً وفيلا وإقامة في مراكش، مع الأثمنة والتقييمات والمواقع والحجز، بالعربية والفرنسية والإنجليزية.
 
-- 🌐 الموقع: https://hotels-marrakech.netlify.app
+- 🌐 الموقع: https://youssefoumalk1985-design.github.io/Youtech
 - 💻 الكود: https://github.com/youssefoumalk1985-design/Youtech
 
 ## 🛠️ كنخدم بـ — I work with

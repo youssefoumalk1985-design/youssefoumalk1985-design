@@ -7,7 +7,7 @@
 ### 🏨 فنادق مراكش — Hotels Marrakech
 دليل 85 فندقاً ورياضاً وفيلا وإقامة في مراكش، مع الأثمنة والتقييمات والمواقع والحجز، بالعربية والفرنسية والإنجليزية.
 
-- 🌐 الموقع: https://youssefoumalk1985-design.github.io/Youtech
+- 🌐 الموقع: https://hotels-marrakech.pages.dev
 - 💻 الكود: https://github.com/youssefoumalk1985-design/Youtech
 
 ## 🛠️ كنخدم بـ — I work with

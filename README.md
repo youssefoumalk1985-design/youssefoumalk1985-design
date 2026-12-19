@@ -71,7 +71,7 @@
 ### GPS الأطلس — Atlas GPS
 
 <a href="https://atlas-gps.pages.dev/landing.html">
-  <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?w=1200&q=80&auto=format&fit=crop" alt="Atlas Mountains, Morocco" width="100%" />
+  <img src="https://images.pexels.com/photos/5064609/pexels-photo-5064609.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Traveler with backpack holding a phone in the Atlas Mountains" width="100%" />
 </a>
 
 **تطبيق GPS مجاني لمراكش والأطلس الكبير**

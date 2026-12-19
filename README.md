@@ -8,6 +8,15 @@
 
 🇲🇦 مطور ويب من مراكش، المغرب — كنبني مواقع مفيدة للناس بلغات متعددة.
 
+![Profile views](https://komarev.com/ghpvc/?username=youssefoumalk1985-design&label=Visitors&color=D4A017&style=for-the-badge)
+
+[![Follow](https://img.shields.io/github/followers/youssefoumalk1985-design?label=Follow%20me&style=for-the-badge&color=16A34A&logo=github)](https://github.com/youssefoumalk1985-design)
+[![Star Hotels Marrakech](https://img.shields.io/github/stars/youssefoumalk1985-design/Youtech?label=⭐%20Hotels%20Marrakech&style=for-the-badge&color=D4A017)](https://github.com/youssefoumalk1985-design/Youtech)
+[![Star Atlas GPS](https://img.shields.io/github/stars/youssefoumalk1985-design/atlas-gps?label=⭐%20Atlas%20GPS&style=for-the-badge&color=16A34A)](https://github.com/youssefoumalk1985-design/atlas-gps)
+[![Guestbook](https://img.shields.io/badge/💬_Guestbook-Leave_a_kind_word-7C3AED?style=for-the-badge)](https://github.com/youssefoumalk1985-design/youssefoumalk1985-design/discussions)
+
+**👋 دخلتي تشوف المشاريع؟ مرحباً بيك! دير ⭐ للمشروع اللي عجبك، تابعني، وخلي ليا كلمة زوينة في [دفتر الزوار](https://github.com/youssefoumalk1985-design/youssefoumalk1985-design/discussions) 💬**
+
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)

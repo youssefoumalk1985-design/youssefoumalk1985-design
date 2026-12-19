@@ -3,7 +3,7 @@
 # 👋 السلام، أنا Youssef Oumalk
 
 <a href="https://hotels-marrakech.pages.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=D4A017&center=true&vCenter=true&width=650&lines=Web+Developer+from+Marrakech+%F0%9F%87%B2%F0%9F%87%A6;Building+Hotels+Marrakech+%E2%80%94+85+places;Arabic+%E2%80%A2+Fran%C3%A7ais+%E2%80%A2+English" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=D4A017&center=true&vCenter=true&width=650&lines=Web+Developer+from+Marrakech+%F0%9F%87%B2%F0%9F%87%A6;Building+Hotels+Marrakech+%E2%80%94+85+places;Building+Atlas+GPS+%E2%80%94+Offline+Navigation;Arabic+%E2%80%A2+Fran%C3%A7ais+%E2%80%A2+English" alt="Typing SVG" />
 </a>
 
 🇲🇦 مطور ويب من مراكش، المغرب — كنبني مواقع مفيدة للناس بلغات متعددة.
@@ -23,7 +23,7 @@
 
 ---
 
-## 🚀 المشروع المميز — Featured Project
+## 🚀 المشاريع — Featured Projects
 
 <div align="center">
 
@@ -68,9 +68,38 @@
 
 <div align="center">
 
+### GPS الأطلس — Atlas GPS
+
+<a href="https://atlas-gps.pages.dev/landing.html">
+  <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?w=1200&q=80&auto=format&fit=crop" alt="Atlas Mountains, Morocco" width="100%" />
+</a>
+
+**تطبيق GPS مجاني لمراكش والأطلس الكبير**
+ناطق بالدارجة · خريطة أقمار اصطناعية · بلايص الطريق · GPS بلا إنترنت
+
+[![Live App](https://img.shields.io/badge/🌐_Live_App-atlas--gps.pages.dev-16A34A?style=for-the-badge)](https://atlas-gps.pages.dev)
+[![Download APK](https://img.shields.io/badge/⬇️_Download-APK_v1.3.0-D4A017?style=for-the-badge)](https://atlas-gps.pages.dev/landing.html)
+[![Source Code](https://img.shields.io/badge/💻_Source_Code-atlas--gps-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/youssefoumalk1985-design/atlas-gps)
+
+</div>
+
+| ✨ | الميزة |
+|---|---|
+| 📍 | GPS بلا إنترنت و12 قرية ومكان في الأطلس |
+| 🔊 | ناطق بالدارجة والفرنسية وتنبيه الخروج على الطريق |
+| 🛰️ | خريطة عادية وخريطة الأقمار الاصطناعية |
+| ☕ | مقاهي ومساجد واستراحات وبنزين في الطريق |
+| 🚶 | مشي · سيارة · دراجة · طاكسي · حافلة |
+| 📱 | APK أندرويد مع تنبيه التحديثات داخل التطبيق |
+
+
+---
+
+<div align="center">
+
 ### 📬 تواصل معايا — Contact
 
-[WhatsApp](https://wa.me/212669731146) · [Facebook](https://www.facebook.com/share/1JDUCKpXop/) · [Ko-fi](https://ko-fi.com/hotelsmarrakech) · [Hotels Marrakech](https://hotels-marrakech.pages.dev)
+[WhatsApp](https://wa.me/212669731146) · [Facebook](https://www.facebook.com/share/1JDUCKpXop/) · [Ko-fi](https://ko-fi.com/hotelsmarrakech) · [Hotels Marrakech](https://hotels-marrakech.pages.dev) · [Atlas GPS](https://atlas-gps.pages.dev/landing.html)
 
 *من مراكش، بحب 🇲🇦 — Made in Marrakech with ❤️*
 

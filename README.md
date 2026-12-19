@@ -12,7 +12,7 @@
 
 ## 🛠️ كنخدم بـ — I work with
 
-HTML · CSS · JavaScript · GitHub · Netlify
+HTML · CSS · JavaScript · GitHub · Cloudflare Pages
 
 ## 📬 تواصل معايا — Contact
 

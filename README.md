@@ -27,6 +27,7 @@
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/212669731146)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1JDUCKpXop/)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/hotelsmarrakech)
+[![Patreon](https://img.shields.io/badge/Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/HotelsMarrakech)
 
 </div>
 
@@ -108,7 +109,7 @@
 
 ### 📬 تواصل معايا — Contact
 
-[WhatsApp](https://wa.me/212669731146) · [Facebook](https://www.facebook.com/share/1JDUCKpXop/) · [Ko-fi](https://ko-fi.com/hotelsmarrakech) · [Hotels Marrakech](https://hotels-marrakech.pages.dev) · [Atlas GPS](https://atlas-gps.pages.dev/landing.html)
+[WhatsApp](https://wa.me/212669731146) · [Facebook](https://www.facebook.com/share/1JDUCKpXop/) · [Ko-fi](https://ko-fi.com/hotelsmarrakech) · [Patreon](https://www.patreon.com/c/HotelsMarrakech) · [Hotels Marrakech](https://hotels-marrakech.pages.dev) · [Atlas GPS](https://atlas-gps.pages.dev/landing.html)
 
 *من مراكش، بحب 🇲🇦 — Made in Marrakech with ❤️*
 
